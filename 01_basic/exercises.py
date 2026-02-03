@@ -87,4 +87,92 @@ print("4. El resultado debería ser 1")
 resultado = int(round(3.1416) / 2)
 print("Valor de PI (aproximado):", 3.1416)
 print("PI redondeado:", round(3.1416))
-print("División entera de PI redondeado entre 2:", resultado)
+print("División entera de PI redondeado entre 2:", resultado, "\n")
+
+
+
+print("---------------------- MAS EJERCICIOS -------------------- \n")
+"""
+Mas ejercicios
+
+"""
+
+#Print y variables
+
+"""
+1. Muestra el mensaje en pantalla: "Hola, estoy aprendiendo python"
+
+"""
+
+mensaje = "Hola estoy aprendiendo python"
+print(mensaje)
+
+"""
+2. Datos personales
+
+Crea variables para: nombre, edad, ciudad
+
+Imprime una frase como: Mi nombre es Juan, tengo 20 años y vivo en Bogotá
+"""
+
+mi_nombre = "Juan Manuel"
+mi_edad = 22
+mi_ciudad = "Chinchiná"
+
+print(f'Mi nombre es {mi_nombre}, tengo {mi_edad} años y vivo en {mi_ciudad}')
+
+"""
+
+3. Declara dos variables con números enteros.
+
+Imprime la suma de ambos.
+"""
+
+num1 = 30
+num2 = 50
+
+print(num1 + num2)
+
+
+#Casting Basico
+
+"""
+Declara una variable con el valor "25" (texto).
+
+Conviértela a entero.
+
+Súmale 10 y muestra el resultado.
+"""
+
+valor = "25"
+
+valor = int(valor) + 10
+
+print(valor)
+
+"""
+🔥 Reto (opcional)
+
+Conversor de edad
+
+Pide la edad en años.
+
+Calcula cuántos meses y días ha vivido (aprox).
+
+Muestra el resultado.
+
+"""
+
+DIAS_EN_AÑO = 365
+MESES_EN_AÑO = 12
+
+edad_años = input("Por favor ingresa tu edad (en años): \n")
+edad_años = int(edad_años)
+
+dias_vividos = edad_años * DIAS_EN_AÑO
+meses_vividos = edad_años * MESES_EN_AÑO
+
+print(f'Según su edad, usted ha vivido {dias_vividos} dias y {meses_vividos} meses')
+
+
+
